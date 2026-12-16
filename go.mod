@@ -1,6 +1,6 @@
 module github.com/computerswereamistake/tabs
 
-go 1.27
+go 1.27.5
 
 require (
 	go.etcd.io/bbolt v1.5.1
